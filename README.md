@@ -14,7 +14,6 @@ I enjoy turning ideas into digital products, solving problems through technology
 - 💻 Focused on Full-Stack Web Development.
 - 🌱 Continuously improving my software development skills.
 - 🚀 Building practical web applications and personal projects.
-- 🎯 Interested in international remote opportunities.
 - 🤝 Open to collaboration and learning opportunities.
 
 ---
@@ -69,8 +68,8 @@ A project focused on Quran reading and memorization.
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/amutechdynamic
-- Portfolio: Add your portfolio website link here.
-- LinkedIn: Add your LinkedIn profile link here.
+- Portfolio: https://alamin-portfolio.pages.dev
+- LinkedIn: ...
 
 ---
 
